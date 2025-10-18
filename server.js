@@ -9,7 +9,7 @@ server.use(middlewares);
 // 🔁 Add rewrite rules before router
 server.use(
   jsonServer.rewriter({
-    "/discovery/api/table/recent": "/discovery/api/table/recent",
+    "/discovery/api/table/recent": "/discovery-api-table-recent",
   })
 );
 
