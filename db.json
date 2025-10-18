@@ -1,0 +1,15 @@
+{
+  "posts": [
+    { "id": 1, "title": "json-server", "author": "typicode" },
+    { "id": 2, "title": "json-server", "author": "typicode" }
+  ],
+  "comments": [
+    { "id": 1, "body": "some comment", "postId": 1 },
+    { "id": 2, "body": "some comment", "postId": 2 }
+  ],
+  "profile": { "name": "typicode" },
+  "discovery-api-table-recent": [
+    { "id": 1, "title": "table-1", "author": "foo" },
+    { "id": 2, "title": "table-2", "author": "bar" }
+  ]
+}
