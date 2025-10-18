@@ -11,5 +11,9 @@
   "discovery-api-table-recent": [
     { "id": 1, "title": "table-1", "author": "foo" },
     { "id": 2, "title": "table-2", "author": "bar" }
+  ],
+  "arc-api-securitygroup": [
+    { "id": 1, "title": "securitygroup-1", "author": "foo" },
+    { "id": 2, "title": "securitygroup-2", "author": "bar" }
   ]
 }

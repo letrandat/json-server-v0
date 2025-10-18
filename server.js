@@ -10,6 +10,7 @@ server.use(middlewares);
 server.use(
   jsonServer.rewriter({
     "/discovery/api/table/recent": "/discovery-api-table-recent",
+    "/arc/api/securitygroup*": "/arc-api-securitygroup$1",
   })
 );
 
